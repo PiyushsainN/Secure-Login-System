@@ -1,6 +1,6 @@
 Secure Login System
 
-A secure login and registration simple, responsivystem built using HTML, CSS, and JavaScript. This system allows users to register, log in, and access a secure dashboard with a clean UI and smooth animations. User data is stored in localStorage (for demonstration purposes).
+A secure login and registration simple, responsiv system built using HTML, CSS, and JavaScript. This system allows users to register, log in, and access a secure dashboard with a clean UI and smooth animations. User data is stored in localStorage (for demonstration purposes).
 
  Features
 
