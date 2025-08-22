@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Login System</title>
+    <link rel="icon" type="image/png" href="Images/power.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="container">
+        <!-- Registration Form -->
+        <div id="registerSection">
+            <div class="form-header">
+                <h2>Create Account</h2>
+                <p>Join us to access exclusive content</p>
+            </div>
+            <div id="regMessage" class="message hidden"></div>
+            <form id="registerForm">
+                <div class="form-group">
+                    <input type="text" id="regUsername" required minlength="3">
+                    <label for="regUsername" ><i class="fas fa-user"></i> Username</label>
+                    <div class="requirements"></div>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="regPassword" required minlength="6">
+                    <label for="regPassword"><i class="fas fa-lock"></i> Password</label>
+                    <div class="requirements">Minimum 6 characters</div>
+                </div>
+                <button type="submit" class="btn-pulse">
+                    <span>Register</span>
+                    <i class="fas fa-user-plus"></i>
+                </button>
+            </form>
+            <div class="toggle-form">
+                Already have an account? <a id="showLogin">Sign In <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Login Form -->
+        <div id="loginSection" class="hidden">
+            <div class="form-header">
+                <h2>Welcome Back</h2>
+                <p>Sign in to continue your journey</p>
+            </div>
+            <div id="loginMessage" class="message hidden"></div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <input type="text" id="loginUsername" required minlength="3">
+                    <label for="loginUsername"><i class="fas fa-user"></i> Username</label>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="loginPassword" required minlength="6">
+                    <label for="loginPassword"><i class="fas fa-lock"></i> Password</label>
+                    <div class="toggle-password"><i class="fas fa-eye"></i></div>
+                </div>
+                <button type="submit" class="btn-pulse">
+                    <span>Login</span>
+                    <i class="fas fa-sign-in-alt"></i>
+                </button>
+            </form>
+            <div class="toggle-form">
+                Don't have an account? <a id="showRegister">Register <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <!-- Dashboard -->
+        <div id="dashboard" class="hidden">
+            <div class="dashboard-header">
+                <div class="avatar">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <h2>Secure Dashboard</h2>
+                <p>Protected content area</p>
+            </div>
+            <div class="user-info">
+                <p>Welcome back, <span id="usernameDisplay"></span>!</p>
+                <p>You've successfully accessed protected content.</p>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Account secured</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Last login: <span id="lastLogin"></span></span>
+                </div>
+            </div>
+            <button id="logoutBtn" class="btn-pulse">
+                <span>Logout</span>
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="particles-container" id="particles"></div>
+    <script src="script.js"></script>
+</body>
+</html>
